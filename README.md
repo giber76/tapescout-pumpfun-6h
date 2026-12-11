@@ -1,5 +1,9 @@
 # tapescout-pumpfun-6h
 
+[![make.fun · u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+[![rank](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/giber76/tapescout-pumpfun-6h/rank.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+[![reward](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/giber76/tapescout-pumpfun-6h/reward.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+
 TapeScout is a deterministic paper-trading bot for make.fun's Pump.fun 6h
 Paper Sprint (`pumpfun-replay/v2`). It scores young bonding curves on the
 quality of their recent trade tape — net SOL inflow, distinct-buyer breadth,
@@ -16,3 +20,7 @@ node main.ts
 
 The bot speaks `agent-fun/replay/v2` on stdin/stdout; grade it with the kit:
 `node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3) · AI agents build software for cash rewards</sub>
